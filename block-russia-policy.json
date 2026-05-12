@@ -1,0 +1,6 @@
+{
+  "policy_name": "Block Russia Traffic",
+  "country": "RU",
+  "action": "block",
+  "status": "enabled"
+}
